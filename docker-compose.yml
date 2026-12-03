@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: proj-postgres
+    environment:
+      POSTGRES_USER: proj
+      POSTGRES_HOST_AUTH_METHOD: trust
+      POSTGRES_DB: conflict_monitoring
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata_conflict:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U proj -d conflict_monitoring"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  pgdata_conflict:

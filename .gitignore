@@ -1,0 +1,28 @@
+Hassas API Anahtarları ve Ortam Değişkenleri
+.env
+.env.local
+.env.*
+
+Jupyter Notebook ve Python Önbellek Dosyaları
+.ipynb_checkpoints/
+pycache/
+*.py[cod]
+*$py.class
+
+Sanal Ortamlar (Virtual Environments)
+venv/
+.venv/
+env/
+conda-meta/
+
+Yerel Yedek Veritabanı Dosyaları (PostgreSQL Docker kullanıldığı için repoya girmemeli)
+*.db
+*.sqlite
+*.sqlite3
+conflict_monitoring.db
+
+İşletim Sistemi ve IDE Dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
